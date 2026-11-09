@@ -12,3 +12,6 @@ eyre = "0.6.12"
 ipnetwork = "0.21.1"
 lazy_static = "1.5.0"
 log = "0.4.27"
+
+[build-dependencies]
+build-version = { git = "https://github.com/tatari-tv/build-version-rs", tag = "v0.1.0", version = "0.1.0" }
